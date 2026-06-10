@@ -1,0 +1,8 @@
+venv/
+tts-app/venv/
+__pycache__/
+tts-app/__pycache__/
+audio_cache/
+tts-app/audio_cache/
+*.wav
+.DS_Store

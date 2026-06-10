@@ -1,0 +1,4 @@
+fastapi
+uvicorn[standard]
+supertonic
+python-multipart
